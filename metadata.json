@@ -1,0 +1,6 @@
+{
+  "name": "Orbita Info — Radios d'Actualité sur Globe 3D",
+  "description": "Faites tourner le globe terrestre en 3D et écoutez en direct les radios d'actualité et d'information de chaque pays avec lecteur audio moderne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
